@@ -240,33 +240,28 @@
 }
 
 .person_name_feynman {
-  position: relative;
-  bottom: 319px;
-  left: -30px;
+  top: -30px;
+  left: 319px;
 }
 
 .person_name_burbidge {
-  position: relative;
-  bottom: 96px;
-  left: 125px;
+  top: 96px;
+  right: 125px;
 }
 
 .person_name_cannon {
-  position: relative;
-  top: 216px;
-  left: 18px;
+  bottom: 18px;
+  right: 216px;
 }
 
 .person_name_mitchell {
-  position: relative;
-  top: 82px;
+  bottom: 82px;
   left: 142px;
 }
 
 .person_name_tarter {
-  position: relative;
-  bottom: 79px;
-  right: 159px;
+  top: 79px;
+  left: 159px;
 }
 
 .person__image {
